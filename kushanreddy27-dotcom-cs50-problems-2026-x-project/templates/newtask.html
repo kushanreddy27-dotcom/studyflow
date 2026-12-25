@@ -1,0 +1,23 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Task
+{% endblock %}
+
+{% block body %}
+<h2>Add a Task!</h2>
+<form action="/newtask" method="post">
+    <div class="mb-3">
+    <input class="form-control mx-auto w-auto" name="task" type="text" autofocus placeholder="Task" autocomplete="off"></div>
+    <div class="mb-3">
+        <input class="form-control mx-auto w-auto" name="subject" type="text" placeholder="Subject" autocomplete="off">
+    </div>
+    <div class="mb-3">
+        <input class="form-control mx-auto w-auto" name="deadline" type="text" placeholder="Deadline date/month" autocomplete="off">
+    </div>
+    <div style=" justify-content: center; align-items: center; display: flex;">
+    <button class="btn btn-primary" type="sumbit">Add</button>
+    </div>
+</form>
+</div>
+{% endblock %}

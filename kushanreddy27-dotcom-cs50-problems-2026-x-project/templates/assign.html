@@ -1,0 +1,53 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Assignment
+{% endblock %}
+
+{% block body %}
+<h2>Add a Long Term Assignment!</h2>
+<form action="/assignment" method="post">
+    <div class="mb-3">
+    <input class="form-control mx-auto w-auto" name="task" type="text" autofocus placeholder="Task" autocomplete="off"></div>
+    <div class="mb-3">
+        <input class="form-control mx-auto w-auto" name="subject" type="text" placeholder="Subject" autocomplete="off">
+    </div>
+    <div class="mb-3">
+        <input class="form-control mx-auto w-auto" name="deadline" type="text" placeholder="Deadline date/month" autocomplete="off">
+    </div>
+    <div style=" justify-content: center; align-items: center; display: flex;">
+    <button class="btn btn-primary" type="sumbit">Add</button>
+    </div>
+</form>
+</div>
+<table class="table table-hover">
+  <thead>
+    <tr>
+      <th scope="col">Task</th>
+      <th scope="col">Subject</th>
+      <th scope="col">Deadline</th>
+      <th scope="col">Result</th>
+    </tr>
+  </thead>
+  {% for assignment in assignments %}
+  <tbody>
+    <tr class="table-active">
+      <th scope="row">{{ assignment.task }}</th>
+      <td>{{ assignment.subject }}</td>
+      <td>{{ assignment.deadline }}</td>
+      <form action="/completed">
+        <td>
+          <button class="btn btn-primary" name="assignid" type="submit" value="{{ assignment.id}}">Completed</button>
+        </td>
+      </form>
+    </tr>
+    <tr class="table-primary">
+      <th scope="row"></th>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+  </tbody>
+  {% endfor %}
+</table>
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+{% block title %}
+    Dashboard
+{% endblock %}
+
+{% block body %}
+<div class="card text-white bg-primary mb-3" style="max-width: 20rem;">
+  <div class="card-header">Hello! {{ name }}</div>
+  <div class="card-body">
+    <h4 class="card-title">"Long-term consistency trumps short-term intensity." — Bruce Lee</h4>
+    <p class="card-text">let us work together.</p>
+  </div>
+</div>
+<div class="card text-white bg-success mb-3 mx-auto" style="max-width: 20rem;">
+  <div class="card-header">Completed</div>
+  <div class="card-body">
+    <h4 class="card-title">Congrats! you have done it</h4>
+    <p class="card-text">{{ completed_count }} Completed so far.Keep going!</p>
+  </div>
+</div>
+<div class="card text-white bg-danger mb-3 mx-right ms-auto" style="max-width: 20rem;">
+  <div class="card-header">Pending</div>
+  <div class="card-body">
+    <h4 class="card-title">aha!</h4>
+    <p class="card-text">You still have {{ total_task }} more to complete.</p>
+  </div>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends "layout1.html" %}
+
+{% block title %}
+      Register
+{% endblock %}
+
+{% block body %}
+
+<div>
+<form action="/register" method="post">
+    <div class="mb-3">
+    <input class="form-control mx-auto w-auto" name="username" type="text" autofocus placeholder="Username" autocomplete="off"></div>
+    <div class="mb-3">
+        <input class="form-control mx-auto w-auto" name="password" type="password" placeholder="Password" autocomplete="off">
+    </div>
+    <div class="mb-3">
+        <input class="form-control mx-auto w-auto" name="passwordagain" type="password" placeholder="Password Again" autocomplete="off">
+    </div>
+    <div style=" justify-content: center; align-items: center; display: flex;">
+    <button class="btn btn-primary" type="sumbit">Register</button>
+    </div>
+</form>
+</div>
+{% endblock %}

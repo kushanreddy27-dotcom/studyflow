@@ -1,0 +1,6 @@
+Flask
+flask-Session
+cs50
+flask-Login
+werkzeug.security
+helpers
